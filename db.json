@@ -1,0 +1,144 @@
+{
+  "products" : [
+  {
+    "id": 1,
+    "title": "غسول الوجه من ناتورينا | Naturina Facial Cleanser",
+    "image": "/images/Naturina-Facial-Cleanser.jpeg",
+    "description": "غسول وجه Handmade لطيف على البشرة، ينظفها بفعالية من الأوساخ والدهون الزائدة بدون ما يسبب جفاف.تركيبة متوازنة بتساعد على تنقية المسام، تهدئة البشرة، والحفاظ على نضارتها الطبيعية.مناسب لجميع أنواع البشرة.",
+    "keypoints": "Gentle on skin - Cleanses the skin effectively - Helps purify pores - Soothes & calms the skin - Suitable for all skin types",
+    "size": "150ml",
+    "price": "170EGP",
+    "made": "Handmade with care | NATURINA"
+  },
+  {
+    "id": 2,
+    "title": "سيرم النياسيناميد من ناتورينا | Naturina Niacinamide Serum",
+    "image": "/images/Naturina-Niacinamide-Serum.jpeg",
+    "description": "سيرم Handmade خفيف على البشرة وسريع الامتصاص، يساعد على تنظيم إفراز الدهون، شدّ البشرة، وتحسين ملمسها وتوحيد لونها مع الاستخدام المنتظم.يعمل على تهدئة البشرة وتقليل مظهر المسام، ويمنح إحساس بالانتعاش مع رائحة الياسمين الهادئة.",
+    "keypoints": "Helps balance oily skin - Tightens the skin - Improves skin texture - Supports brighter skin tone - Helps reduce pore appearance - Lightweight & fast absorbing - Jasmine scent - Handmade formula",
+    "size": "30ml",
+    "price": "160EGP",
+    "made": "Handmade with care | NATURINA"
+  },
+  {
+    "id": 3,
+    "title": "كريم الترطيب والتفتيح من ناتورينا | Naturina Moisturizing & Brightening Cream",
+    "image": "/images/Naturina-Moisturizing&Brightening-Cream.jpeg",
+    "description": "كريم Handmade مخصص للاستخدام بعد سيرم النياسيناميد، بيساعد على ترطيب البشرة بعمق، تهدئتها، وتحسين مظهرها العام.يفتح البشره و يدعم توحيد لونها ، يقلل مظهر البهتان، ويترك البشرة ناعمة ومشرقة مع الاستخدام المنتظم.يحتوي علي البانثينول، ڤيتامين C، ڤيتامين E و زيت العرق سوس.مناسب للاستخدام اليومي.",
+    "keypoints": "Deeply moisturizes the skin - Helps brighten skin tone - Supports skin barrier - Calms and softens the skin - Ideal after serums - Suitable for daily use - Handmade formula",
+    "size": "50ml",
+    "price": "110EGP"
+  },
+    {
+    "id": 4,
+    "title": "تنت الخدود من ناتورينا | Naturina Cheek Tint",
+    "image": "/images/Naturina-Cheek-Tint.jpeg",
+    "description": "تنت خدود Handmade بتركيبة كريمية مرطِّبة، يمنحك لون طبيعي ناعم مع لمعة خفيفة.يساعد على ترطيب البشرة وحمايتها من الجفاف، ويتركها ناعمة ومظهرها صحي ومشرق.متوفر ب 4 درجات -احمر -خوخي -بني -وردي -نكهه الفراولة و الشيكولاتة -مناسب للاستخدام اليومي",
+    "keypoints": "Moisturizing creamy texture - Gives natural soft color - Gives natural soft color - Gives natural soft color - Available in 4 shades - Handmade formula - Available Colors: Red, Peach, Brown, Pink",
+    "size": "15ml",
+    "price": "85EGP",
+    "made": "Handmade with care | NATURINA"
+  },
+  {
+    "id": 5,
+    "title": "ناتورينا أي رول أون بن | Naturina Eye Roll-On Pen",
+    "image": "/images/Naturina-Eye-Roll-On-Pen.jpeg",
+    "description": "كريم عين Handmade خفيف وفعال، يساعد على تهدئة منطقة العين وتقليل الانتفاخ والهالات السوداء مع الاستخدام المنتظم. - يحتوي على مكونات فعالة: Caffeine: يقلل الانتفاخ ويزيد من حيوية العين. Niacinamide: يساعد على توحيد لون البشرة وتقليل الهالات الداكنة. Panthenol: يرطب ويهدئ البشرة الحساسة حول العين. Licorice extract & Vitamin E: تغذية وراحة للجلد حول العين.",
+    "keypoints": "Reduces puffiness - Helps minimize dark circles - Hydrates & soothes delicate skin - Brightens under-eye area - Lightweight & fast absorbing - Handmade formula",
+    "size": "20ml",
+    "price": "140EGP",
+    "made":"Handmade with care | NATURINA"
+  },
+  {
+    "id": 6,
+    "title": "سيروم البشرة الجافة من ناتورينا | Naturina Dry Skin Serum",
+    "image": "/images/Naturina-Dry-Serum.jpeg",
+    "description": "سيروم Handmade غني بالزيوت الطبيعية لترطيب البشرة الجافة بعمق وتجديدها. - يساعد على تغذية البشرة، تقليل الجفاف والخشونة، وتركها ناعمة ومشرقة مع الاستخدام المنتظم.",
+    "keypoints": "Deeply nourishes dry skin - Helps reduce dryness & roughness - Improves skin texture - Lightweight & fast absorbing - Handmade formula",
+    "keyingredients": "Licorice oil - Frankincense oil - Paraffin oil - Vitamin E & C oils",
+    "size": "30ml",
+    "price": "160EGP",
+    "made": "Handmade with care | NATURINA"
+  },
+  {
+    "id": 7,
+    "title": "منتج إزالة الحبوب من ناتورينا | Naturina Acne Spot Treatment",
+    "image": "/images/Naturina-Acne-Spot-Treatment.jpeg",
+    "description" : "منتج Handmade خفيف على البشرة ويستهدف الحبوب والبثور بفعالية. - يعمل على تهدئة البشرة وتقليل الالتهابات مع الاستخدام المنتظم، مع الحفاظ على نظافة المسام.",
+    "keypoints": "Targets acne & pimples - Reduces inflammation - Helps cleanse pores - Soothes irritated skin - Lightweight & fast absorbing - Handmade formula",
+    "size": "50ml",
+    "price": "110EGP",
+    "made": "Handmade with care | NATURINA"
+  },
+  {
+    "id": 8,
+    "title": "لوشن الجسم من ناتورينا | Naturina Body Lotion",
+    "image": "/images/Naturina-Body-Lotion.jpeg",
+    "description": "لوشن Handmade غني بالمرطبات الطبيعية لترطيب البشرة بعمق وتركها ناعمة ومشرقة. - يساعد على تغذية البشرة وحمايتها من الجفاف، مع رائحة طبيعية منعشة ومختلفة حسب الاختيار.",
+    "availablescents": "Oud – عود - Tender – تندر - Fruits – فواكه ",
+    "keypoints": "Deeply moisturizes skin - Nourishes & softens - Lightweight & non-greasy - Smooth & healthy skin appearance - Handmade formula",
+    "size": "220ml",
+    "price": "200EGP",
+    "made":"Handmade with care | NATURINA"
+  },
+  {
+    "id": 9,
+    "title": "سكراب الجسم من ناتورينا | Naturina Body Scrub",
+    "image": "/images/Naturina-Body-Scrub.jpeg",
+    "description": "سكراب Handmade كريمي وسريع الامتصاص، صُمم ليمنح البشرة تجربة تقشير سلسة وفعّالة. - الحبيبات الدقيقة تساعد على إزالة الخلايا الميتة بلطف، بينما القوام الكريمي يغذي البشرة ويتيح امتصاص العناصر المفيدة بعمق، مما يتركها ناعمة ومرتبة ومشرقة. - كما يساهم في تفتيح البشرة وتحسين ملمسها. - مناسب للجسم و الوجه، يزيل الرؤوس البيضاء من الوجه. - متوفر بالفحم كمقشر قوي للبشره العاديه  - متوفر بدون فحم للبشره الحساسه",
+    "keypoints": "Gently exfoliates dead skin - Creamy & fast absorbing - Smooths & nourishes skin - Brightens skin tone - Handmade formula",
+    "size": "200ml",
+    "price": "160EGP",
+    "made":"Handmade with care | NATURINA"
+  },
+  {
+    "id": 10,
+    "title": "NATURINA Hair Mist | ناتورينا هير ميست ",
+    "image": "/images/Naturina-Hair-Mist.jpeg",
+    "description": "يمنح  شعرك عطراً فريداً يدوم حتى 3 أيام، مع ملمس ناعم وحريري يترك شعرك رطباً وحيوياً طوال اليوم. منتج مثالي لإضافة لمسة عطرية لشعرك بسهولة وسرعة. - Hair Mist provides your hair with a unique fragrance that lasts up to 3 days, leaving it soft, silky, and full of vitality. Perfect for an effortless aromatic touch for your hair.",
+    "size": "70ml",
+    "price": "110EGP"
+  },
+  {
+    "id": 11,
+    "title": "شامبو ناتورينا – Naturina Shampoo",
+    "image": "/images/Naturina-Shampoo.jpeg",
+    "description": "شامبو ناتورينا خالٍ من السلفات والبارابين، مضاد للتساقط، مصمم لتنظيف الشعر بلطف مع الحفاظ على صحته وحيويته. يحتوي على مزيج غني من الكافيين وخلاصة بذور العنب، وخلاصة الروزماري، وخلاصة الأرجان، وخلاصة الجوجوبا لتعزيز التغذية وتقوية الشعر من الجذور حتى الأطراف. - كما يحتوي على فيبر هانس وبانثينول لترطيب الشعر وتركه ناعماً وسهل التسريح. يُنصح بتدليك فروة الرأس بلطف لمدة 2 إلى 3 دقائق مع كل استخدام لتعزيز الدورة الدموية وامتصاص المكونات المفيدة. - يُستخدم مرة أسبوعياً للحفاظ على صحة ولمعان الشعر بشكل مثالي.",
+    "descriptioneng": "Naturina Shampoo is sulfate- and paraben-free, Anti hair loss, designed to gently cleanse the hair while maintaining its health and vitality. Enriched with caffeine, grape seed extract, rosemary extract, argan extract, and jojoba extract, it nourishes and strengthens hair from root to tip. - Contains Fiber Hans and Panthenol to smooth and detangle hair, leaving it soft and manageable. For best results, gently massage the scalp for 2–3 minutes with each use to stimulate circulation and maximize absorption of beneficial ingredients. - Suitable for all hair types, recommended for weekly use to maintain optimal hair health and shine.",
+    "Highlights": "خالٍ من السلفات والبارابين | Sulfate & paraben-free - يغذي الشعر ويقويه | Nourishes & strengthens hair - يترك الشعر ناعماً وسهل التسريح | Soft & manageable hair - تدليك فروة الرأس لمدة 2–3 دقائق مع كل استخدام | 2–3 minutes scalp massage per use",
+    "note": "استخدام أسبوعي للحفاظ على الصحة واللمعان | Weekly use for healthy, shiny hair",
+    "size": "300ml",
+    "price": "250EGP"
+  },
+  {
+    "id": 12,
+    "title": "NATURINA Hair Serum",
+    "image": "/images/Naturina-Hair-Serum.jpeg",
+    "description": "سيرم ناتورينا غني بفيتامين E و زيت الأرجان، بتركيبة خفيفة على الشعر توفر حماية فائقة من الحرارة، الأتربة، والعوامل الخارجية. يحتوي على السيليكونات التي تعمل على حماية الشعر وترطيبه، وتساعد على إعطائه مظهر صحي ولامع، مع تسهيل تمشيطه ومنحه حجماً وحيوية إضافية.",
+    "descriptioneng": "Naturina Hair Serum is enriched with Vitamin E and argan oil , featuring a lightweight formula that provides superior protection against heat, dust, and external aggressors. Its silicone-rich composition shields and moisturizes the hair, giving it a healthy, shiny appearance while adding volume and making it easier to style.",
+    "نقاط أساسية | Highlights": "غني بفيتامين E وخلاصة الأرجان | Enriched with Vitamin E & Argan Extract - حماية من الحرارة والأتربة والعوامل الخارجية | Protects hair from heat, dust & environmental factors - يضيف لمعاناً وحيوية للشعر | Adds shine & vitality - يجعل الشعر سهل التسريح ويمنحه حجم | Smooths hair & adds volume - تركيبة خفيفة على الشعر | Lightweight formula",
+    "size": "120ml",
+    "price": "330EGP"
+  },
+  {
+    "id": 13,
+    "title": "NATURINA Hair Spray",
+    "image": "/images/Naturina-Hair-Spray.jpeg",
+    "description": "هير اسبري من ناتورينا تركيبة مخصصة لتعزيز نمو الشعر وإطالة الخصلات وملء الفراغات في فروة الرأس. غني بالكافيين، النياسيناميد، البانثينول، وخلاصة الجينسنغ، الروزماري، الزنجبيل، وخلاصة شجرة الشاي، مع رائحة منعشة بالنعناع، لتغذية فروة الرأس وتحفيز بصيلات الشعر، والحماية من البكتيريا والفطريات التي تسبب القشرة. - التركيبة الخفيفة وسريعة الامتصاص تساعد على تقوية الشعر، زيادة كثافته، وقف التساقط، ومنحه ملمساً ناعماً وحريرياً، مع حماية من العوامل الخارجية.",
+    "descriptioneng": "Naturina Hair Spray is specially formulated to promote hair growth, lengthening, and filling in sparse areas of the scalp. Enriched with caffeine, niacinamide, panthenol, ginseng extract, rosemary extract, ginger extract, and tea tree extract, with a refreshing peppermint scent, it nourishes the scalp, stimulates hair follicles, and protects against bacteria and fungi that cause dandruff. - The lightweight, fast-absorbing formula strengthens hair, increases density, helps prevent hair loss, and leaves it soft, silky, and protected from environmental aggressors.",
+    "نقاط أساسية | Highlights": "يعزز نمو الشعر، يملأ الفراغات، ويطيل الخصلات | Promotes hair growth, fills sparse areas & lengthens hair - يساعد على وقف تساقط الشعر | Helps prevent hair loss - غني بالكافيين والنياسيناميد والبانثينول | Enriched with caffeine, niacinamide & panthenol - يحتوي على خلاصة الجينسنغ، الروزماري، الزنجبيل وشجرة الشاي | Contains ginseng, rosemary, ginger & tea tree extracts - رائحة منعشة بالنعناع تحمي فروة الرأس | Refreshing peppermint scent protects the scalp - يقوي الشعر ويزيد كثافته | Strengthens hair & increases density - يترك الشعر ناعماً وحريري الملمس | Leaves hair soft & silky - حماية من العوامل الخارجية | Protects against environmental aggressors",
+    "size": "120ml",
+    "price": "300EGP"
+  },
+  {
+    "id": 14,
+    "title": "Naturina Deodorant",
+    "image": "/images/Naturina-Deodorant.jpeg",
+    "description": "مزيل عرق ناتورينا خالٍ من أملاح الألومنيوم والنشا، مصمم للحفاظ على انتعاشك طوال اليوم دون منع التعرق الطبيعي. يساعد على تفتيح منطقة تحت الإبط بلطف ويحمي من الروائح غير المرغوبة، مع تركيبة خفيفة وسهلة الامتصاص لا تترك أثرًا على الملابس. مناسب للبشرة الحساسة، ولا يسبب التهابات أو بقع أو اسمرار، ليمنحك شعوراً بالراحة والثقة طوال اليوم.",
+    "descriptioneng": "Naturina Deodorant is aluminum- and starch-free, designed to keep you feeling fresh all day without blocking natural perspiration. It gently helps brighten the underarm area and protects against unwanted odors, with a lightweight, fast-absorbing formula that leaves no residue on clothing. Suitable for sensitive skin, it does not cause irritation, dark spots, or discoloration, providing all-day comfort and confidence.",
+    "نقاط أساسية | Highlights": "خالٍ من أملاح الألومنيوم والنشا | Aluminum- & starch-free - يحافظ على انتعاشك طوال اليوم | Keeps you fresh all day - يساعد على تفتيح منطقة تحت الإبط | Helps brighten underarm area - يمنع الروائح غير المرغوبة | Protects against unwanted odors - تركيبة خفيفة وسهلة الامتصاص | Lightweight & fast-absorbing - مناسب للبشرة الحساسة | Suitable for sensitive skin - لا يسبب التهابات أو بقع أو اسمرار | Does not cause irritation, dark spots, or discoloration",
+    "size": "50ml",
+    "price": "130EGP"
+  }
+]
+}
