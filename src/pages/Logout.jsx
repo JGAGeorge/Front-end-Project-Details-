@@ -1,14 +1,7 @@
 import React from 'react'
-import { logout } from '../features/userSlice'
-import { useDispatch } from 'react-redux'
 
 function Logout() {
-    const dispatch = useDispatch()
-    
-    function handleLogout(e){
-        e.preventDefault()
-        dispatch(logout())
-    }
+
   return (
     <Form className='d-flex flex-column align-items-center p-5 gap-4'>
       <h1 className='text-success'>Welcome<span>Naturina</span></h1>

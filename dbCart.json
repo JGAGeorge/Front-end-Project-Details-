@@ -1,0 +1,18 @@
+{
+  "cart": [
+    {
+      "id": 0,
+      "title": "غسول الوجه من ناتورينا | Naturina Facial Cleanser",
+      "image": "/images/Naturina-Facial-Cleanser.jpeg",
+      "quantity": 1,
+      "price": 0.1
+    },
+    {
+      "id": "1",
+      "title": "غسول الوجه من ناتورينا | Naturina Facial Cleanser",
+      "price": "170EGP",
+      "image": "/images/Naturina-Facial-Cleanser.jpeg",
+      "quantity": 1
+    }
+  ]
+}

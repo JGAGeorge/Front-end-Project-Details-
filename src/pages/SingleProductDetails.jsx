@@ -1,9 +1,35 @@
 import React from 'react'
 import Button from 'react-bootstrap/Button';
 import Card from 'react-bootstrap/Card';
+import Spinner from 'react-bootstrap/Spinner';
+import { useEffect } from 'react';
+import { useDispatch, useSelector } from "react-redux";
+import { useNavigate } from 'react-router-dom';
+import { addToCart } from '../features/cartSlice';
+
 
 
 function SingleProductDetails({details}) {
+  const navigate = useNavigate()
+  const dispatch = useDispatch()
+  const {loading, errorMessage} = useSelector(state => state.cartReducer)
+
+  function handleAddCart() {
+    dispatch(
+      addToCart({
+        id: details.id,
+        title: details.title,
+        price: details.price,
+        image: details.image,
+        quantity: 1,
+      })
+    ).then((res) => {
+      if (res.meta.requestStatus === "fulfilled") {
+        navigate("/cart")
+      }
+    })
+  }
+
   return (
     <Card className='col-lg-9 col-md-4 col-sm-6 m-auto my-5 accordion-body rounded-0 bg-success-subtle border-0 text-success shadow'>
       <Card.Body>
@@ -12,7 +38,7 @@ function SingleProductDetails({details}) {
       <Card.Text>{details.description}</Card.Text>
       <Card.Text>{details.size}</Card.Text>
       <Card.Text>{details.price}</Card.Text>
-        <Button className='m-3 rounded-0' variant="success">Add Cart</Button>
+        <Button className='m-3 rounded-0' variant="success" onClick={handleAddCart}>{loading ? <Spinner></Spinner> : "Add Cart"}</Button>
       </Card.Body>
     </Card>
   )

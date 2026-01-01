@@ -1,0 +1,11 @@
+{
+    "users": [
+    {
+    "id": 1,
+    "name": "admin",
+    "image": "/images/naturina.png",
+    "username": "admin",
+    "password": "admin"
+    }
+  ]
+}

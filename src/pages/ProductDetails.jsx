@@ -1,11 +1,12 @@
 import React, { useEffect, useState } from 'react'
-import { useParams } from 'react-router-dom'
+import { useNavigate, useParams } from 'react-router-dom'
 import axios from 'axios'
 import Spinner from 'react-bootstrap/Spinner'
 import Alert from 'react-bootstrap/Alert'
 import Products from './Products'
 import Card from 'react-bootstrap/Card'; 
 import SingleProductDetails from './SingleProductDetails'
+import { useDispatch, useSelector } from 'react-redux'
 
 
 function ProductDetails() {
@@ -15,6 +16,15 @@ function ProductDetails() {
   const [ product, setProduct ] = useState([])
   const [ loading, setLoading ] = useState(false)
   const [ erorrMessage, setErrorMessage ] = useState("")
+
+  const {user} = useSelector(state => state.loginReducer)
+  const navigate = useNavigate()
+  
+  useEffect(()=>{
+    if(!user.name){
+      navigate("/login")
+    }
+  })
 
   useEffect(()=>{
     fetchProduct()
