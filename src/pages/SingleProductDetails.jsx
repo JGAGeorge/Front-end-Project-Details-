@@ -14,7 +14,7 @@ function SingleProductDetails({details}) {
   const dispatch = useDispatch()
   const {loading, errorMessage} = useSelector(state => state.cartReducer)
 
-  function handleAddCart() {
+function handleAddToCart() {
     dispatch(
       addToCart({
         id: details.id,
@@ -30,6 +30,7 @@ function SingleProductDetails({details}) {
     })
   }
 
+
   return (
     <Card className='col-lg-9 col-md-4 col-sm-6 m-auto my-5 accordion-body rounded-0 bg-success-subtle border-0 text-success shadow'>
       <Card.Body>
@@ -38,7 +39,8 @@ function SingleProductDetails({details}) {
       <Card.Text>{details.description}</Card.Text>
       <Card.Text>{details.size}</Card.Text>
       <Card.Text>{details.price}</Card.Text>
-        <Button className='m-3 rounded-0' variant="success" onClick={handleAddCart}>{loading ? <Spinner></Spinner> : "Add Cart"}</Button>
+        <Button className='m-3 rounded-0' variant="success" onClick={handleAddToCart}>{loading ? <Spinner></Spinner> : "Add Cart"}</Button>
+        {errorMessage && <p className="text-danger">{errorMessage}</p>}
       </Card.Body>
     </Card>
   )

@@ -13,38 +13,58 @@ export const addToCart = createAsyncThunk("cart/addToCart", async (data, thunkAP
 const cartSlice = createSlice({
     name: "cart",
     initialState: {
-        items: [],
+        items: JSON.parse(localStorage.getItem("cart")) || [],
         loading: false,
         errorMessage: "",
+        cartMessage: ""
     },
     reducers: {
         increment: (state, action) => {
-            state.count += 1
+             const item = state.items.find(i => i.id === action.payload);
+             if (item) {
+               item.quantity += 1;
+               localStorage.setItem("cart", JSON.stringify(state.items));
+             }
         },
         decrement: (state, action) => {
-            state.count -= 1
+            const item = state.items.find(i => i.id === action.payload);
+            if(!item) return
+            if (item.quantity > 1) {
+              item.quantity -= 1;
+            } else {
+              state.items = state.items.filter(i => i.id !== action.payload);
+            }
+            localStorage.setItem("cart", JSON.stringify(state.items));
         },
-        reset: (state, action) => {
-            state.count = 0
+        remove: (state, action) => {
+            state.items = state.items.filter(i => i.id !== action.payload)
+            if (state.items.length === 0) {
+              state.cartMessage = "Cart is empty"
+            }
+            localStorage.setItem("cart", JSON.stringify(state.items))
         }
     },
-
-        extraReducers: (builder) => {
-            builder.addCase(addToCart.pending, (state, action)=>{
-                state.loading = true
-                state.errorMessage = ""
-            })
     
-            builder.addCase(addToCart.fulfilled, (state, action)=>{
-                state.loading = false
+    extraReducers: (builder) => {
+        builder.addCase(addToCart.pending, (state, action)=>{
+            state.loading = true
+            state.errorMessage = ""
+        })
+        
+        builder.addCase(addToCart.fulfilled, (state, action)=>{
+            state.loading = false
+            state.cartMessage = "Cart is empty"
             const existingItem = state.items.find(
-              (item) => item.id === action.payload.id
+                item => item.id === action.payload.id
             );
     
             if (existingItem) {
-              existingItem.quantity += 1;
+              existingItem.quantity += action.payload.quantity || 1
             } else {
-              state.items.push(action.payload);
+              state.items.push({
+                ...action.payload, 
+                quantity: action.payload.quantity || 1,
+            });
             }
  
             localStorage.setItem("cart", JSON.stringify(state.items));
@@ -52,11 +72,11 @@ const cartSlice = createSlice({
     
             builder.addCase(addToCart.rejected, (state, action)=>{
                 state.loading = false
-                state.errorMessage = action.payload.message
+                state.errorMessage = action.payload || "Faild to add to cart"
             })
         }
 })
 
-export const {increment, decrement, reset} = cartSlice.actions
+export const {increment, decrement, remove} = cartSlice.actions
 
 export default cartSlice.reducer
