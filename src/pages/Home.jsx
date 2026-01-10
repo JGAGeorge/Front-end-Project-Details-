@@ -2,11 +2,21 @@ import React, { useEffect, useState } from 'react'
 import Spinner from 'react-bootstrap/Spinner'
 import Alert from 'react-bootstrap/Alert'
 import Products from './Products'
+import { useSelector } from 'react-redux'
+import { useNavigate } from 'react-router-dom'
 
 function Home() {
   const [products, setProducts] = useState([])
   const [loading, setLoading] = useState(false)
   const [errorMessage, setErrorMessage] = useState("")
+  const {user} = useSelector(state => state.loginReducer)
+  const navigate = useNavigate()
+
+  useEffect(()=>{
+    if(!user.name){
+      navigate("/login")
+    }
+  })
 
   async function fetchData() {
 

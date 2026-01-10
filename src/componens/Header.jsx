@@ -32,9 +32,6 @@ function Header() {
                         <LinkContainer to="/">
                         <Nav.Link>Home</Nav.Link>
                         </LinkContainer>
-                        <LinkContainer to="/products">
-                        <Nav.Link>Products</Nav.Link>
-                        </LinkContainer>
                         <LinkContainer to="/contact">
                         <Nav.Link>Contact</Nav.Link>
                         </LinkContainer>

@@ -3,7 +3,6 @@ import { useNavigate, useParams } from 'react-router-dom'
 import axios from 'axios'
 import Spinner from 'react-bootstrap/Spinner'
 import Alert from 'react-bootstrap/Alert'
-import Products from './Products'
 import Card from 'react-bootstrap/Card'; 
 import SingleProductDetails from './SingleProductDetails'
 import { useDispatch, useSelector } from 'react-redux'

@@ -3,7 +3,6 @@ import './App.css'
 import Header from './componens/Header'
 import Footer from './componens/Footer'
 import Home from './pages/Home'
-import Products from './pages/Products'
 import ProductDetails from './pages/ProductDetails'
 import SingleProductDetails from './pages/SingleProductDetails'
 import Cart from './pages/Cart'
@@ -21,7 +20,6 @@ function App() {
     <main className='container-fluid'>
     <Routes>
       <Route path='/' element={<Home />} />
-      <Route path='/products' element={<Products />} />
       <Route path='/productdetails/:productID' element={<ProductDetails />} />
       <Route path='/singleproductdetails' element={<SingleProductDetails />} />
       <Route path='/contact' element={<Contact />} />

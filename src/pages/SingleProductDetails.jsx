@@ -32,10 +32,10 @@ function handleAddToCart() {
 
 
   return (
-    <Card className='col-lg-9 col-md-4 col-sm-6 m-auto my-5 accordion-body rounded-0 bg-success-subtle border-0 text-success shadow'>
+    <Card className='col-lg-6 col-md-4 col-sm-6 m-auto my-5 accordion-body rounded-0 bg-success-subtle border-0 text-success shadow'>
       <Card.Body>
         <Card.Title>{details.title}</Card.Title>
-      <Card.Img variant="top" src={details.image} className='w-20 h-10 rounded-0' />
+      <Card.Img variant="top" src={details.image} className='rounded-0' />
       <Card.Text>{details.description}</Card.Text>
       <Card.Text>{details.size}</Card.Text>
       <Card.Text>{details.price}</Card.Text>
