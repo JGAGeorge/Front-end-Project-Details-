@@ -31,7 +31,7 @@ function Login() {
   return (
     <div>
     {errorMessage && <Alert variant="danger">{errorMessage}</Alert>}
-    <Form className=' d-flex flex-column align-items-center p-5 gap-4'onSubmit={handleLogin}>
+    <Form className='d-flex flex-column align-items-center p-5 gap-4'onSubmit={handleLogin}>
       <h1 className='text-success'>Login</h1>
       <Form.Control className='w-25 text-center p-3 rounded-0 outline-0 border-0 bg-success-subtle' type="name" placeholder='Username' value={username} onChange={(e)=> setUserame(e.target.value)} />
       <Form.Control className='w-25 text-center p-3 rounded-0 outline-0 border-0 bg-success-subtle' type="password" placeholder='Password' value={password} onChange={(e)=> setPassword(e.target.value)} />

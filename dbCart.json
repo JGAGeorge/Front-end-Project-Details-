@@ -1,39 +1,5 @@
 {
   "cart": [
-    {
-      "id": "2",
-      "title": "سيرم النياسيناميد من ناتورينا | Naturina Niacinamide Serum",
-      "price": "160EGP",
-      "image": "/images/Naturina-Niacinamide-Serum.jpeg",
-      "quantity": 1
-    },
-    {
-      "id": "2",
-      "title": "سيرم النياسيناميد من ناتورينا | Naturina Niacinamide Serum",
-      "price": "160EGP",
-      "image": "/images/Naturina-Niacinamide-Serum.jpeg",
-      "quantity": 1
-    },
-    {
-      "id": "2",
-      "title": "سيرم النياسيناميد من ناتورينا | Naturina Niacinamide Serum",
-      "price": "160EGP",
-      "image": "/images/Naturina-Niacinamide-Serum.jpeg",
-      "quantity": 1
-    },
-    {
-      "id": "14",
-      "title": "Naturina Deodorant",
-      "price": "130EGP",
-      "image": "/images/Naturina-Deodorant.jpeg",
-      "quantity": 1
-    },
-    {
-      "id": "2",
-      "title": "سيرم النياسيناميد من ناتورينا | Naturina Niacinamide Serum",
-      "price": "160EGP",
-      "image": "/images/Naturina-Niacinamide-Serum.jpeg",
-      "quantity": 1
-    }
+
   ]
 }
